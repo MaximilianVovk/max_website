@@ -166,6 +166,24 @@ body {
     box-shadow: 0 8px 15px rgba(255, 140, 0, 0.3);
 }
 
+/* Cards that link somewhere (publications, awards) */
+a.card-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a.card-link:hover .card-title {
+    text-decoration: underline;
+}
+
+a.card-link .card-title::after {
+    content: " \2197";
+    font-size: 0.9em;
+    opacity: 0.6;
+}
+
 .card-title {
     font-size: 1.5rem;
     margin-bottom: 0.5rem;
